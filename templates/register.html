@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Register - Smart Movie Recommender</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .register-container {
+    background: rgba(44, 62, 80, 0.95);
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 360px;
+  }
+  .register-container h2 {
+    margin-bottom: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .register-container input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+  }
+  .register-container button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    background-color: #09c6f9;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .register-container button:hover {
+    background-color: #045de9;
+  }
+  .register-container a {
+    color: #74b9ff;
+    margin-top: 14px;
+    display: inline-block;
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+  <div class="register-container">
+    <h2>Create New Account</h2>
+    <form method="POST" action="/register">
+      <input type="text" name="username" placeholder="Enter your username" required />
+      <button type="submit">Register</button>
+    </form>
+    <a href="{{ url_for('login') }}">Already have an account? Login</a>
+  </div>
+</body>
+</html>
